@@ -26,9 +26,7 @@ of learning Python programming.
 Projects will be added as I progress.
  
 ## Status
-Currently learning Python.
-✅ گزینه ۲: README مخصوص مهندسی الکترونیک
-این گزینه برای رزومه مرتبط با الکترونیک و طراحی PCB مناسب‌تره.
+Currently learning Python. PCB 
 
 
 
